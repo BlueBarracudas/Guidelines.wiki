@@ -6,8 +6,11 @@ These terms we will be using in our documents and in our communication with each
 * **JobIT** – the name of the Resume Portal
 * **job listing** – the posts made by the Partner of Experts Prime
 
+***
+
 * **System**– term used to refer to the Resume Portal
 
+***
 
 * **Partner** – partner companies of Experts Prime, the companies in the Resume Portal
 * **Admin** – manage the Resume Portal
