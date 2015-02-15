@@ -13,6 +13,6 @@ These terms we will be using in our documents and in our communication with each
 ***
 
 * **Partner** – partner companies of Experts Prime, the companies in the Resume Portal
-* **Admin** – manage the Resume Portal
+* **Admin** – manages the Resume Portal
 * **Student or Applicant**– the student in the Resume Portal
 
