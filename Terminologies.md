@@ -8,6 +8,7 @@ These terms we will be using in our documents and in our communication with each
 
 * **System**– term used to refer to the Resume Portal
 
+
 * **Partner** – partner companies of Experts Prime, the companies in the Resume Portal
 * **Admin** – manage the Resume Portal
 * **Student or Applicant**– the student in the Resume Portal
