@@ -7,4 +7,4 @@ These terms we will be using in our documents and in our communication with each
 * **Partner** – partner companies of Experts Prime
 * **System**– term used to refer to the Resume Portal
 * **Student or Applicant**– the student in the Resume Portal
-* **Job Listing** – the posts made by the Partner of Experts Prime
+* **job listing** – the posts made by the Partner of Experts Prime
