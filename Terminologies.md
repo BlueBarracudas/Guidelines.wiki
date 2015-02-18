@@ -1,4 +1,4 @@
-# Terminilogies
+# Terminologies
 These terms we will be using in our documents and in our communication with each other.
 
 * **Admin**           – Manages the Resume Portal.
