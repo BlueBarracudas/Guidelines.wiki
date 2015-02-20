@@ -1,6 +1,14 @@
 # Communication
 Communication will be done through:
-* asana
-* FB Group Chat
+
+* FB group chat
+    * BlueBarracudas - for general conversations
+    * PMs - for directed messages
+* FB group
+    * Posts - for announcements and updates
+
 * Text
-* Face to face meetings
+    * To inform that you need to be online.
+
+* Google hangouts
+    * For communicating while working collaboratively online.
