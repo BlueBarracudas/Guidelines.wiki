@@ -4,8 +4,9 @@
 * **Description / Notes** - additional information about the task
 * **Assignee** - person assigned with the task	
 * **Assigned By**	- person assigning the task
-* **Date Given** - please follow month/day/year format
-* **Deadline** - please follow month/day/year format	
-* **Date Completed** - please follow month/day/year forma	
+***** Please follow month/day/year format plus time in military format. ******
+* **Date Given** - (ex. 2/20/2015 1800H)
+* **Deadline** 	- (ex. 2/22/2015 1200H)
+* **Date Completed** - (ex. 2/21/2015 0900H) 	
 * **Verified** - T if yes, F otherwise (Yes if the person assigning the task has seen proof that the task is done)
 * **Remarks** - Comments or notes regarding the output of the task, the assignee, or the task itself.
