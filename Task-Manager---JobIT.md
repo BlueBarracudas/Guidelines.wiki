@@ -3,7 +3,8 @@
 * **Task**	- the task to be done
 * **Description / Notes** - additional information about the task
 * **Assignee** - person assigned with the task	
-* **Assigned By**	- person assigning the task
+* **Assigned By**	- person assigning the task  
+
 ***** Please follow month/day/year format plus time in military format. <br> ******
 * **Date Given** - (ex. 2/20/2015 1800H)
 * **Deadline** 	- (ex. 2/22/2015 1200H)
