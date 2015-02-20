@@ -1,5 +1,5 @@
 #Fields
-* **Task ID** - first letter of sheet + task number (ex. I am in ANA sheet, the task is the 3rd so Task ID = A3)	
+* **Task ID** - first letter of sheet + task number (ex. I am in ANA sheet, the task is the 3rd task, so Task ID = A3)	
 * **Task**	- the task to be done
 * **Description / Notes** - additional information about the task
 * **Assignee** - person assigned with the task	
