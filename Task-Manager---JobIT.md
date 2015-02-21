@@ -1,3 +1,18 @@
+#Sheets
+* Home
+    * Tasks are made by PM or QA to be assigned to role heads or PM.
+* ANA
+    * Tasks here are for ANAs only
+    * Tasks are assigned by ANA head or by ANA members
+* DEV
+    * Tasks here are for DEVs only
+    * Tasks are assigned by DEV head or by DEV members
+* QA
+    * Tasks here are for QAs only
+    * Tasks are assigned by QA head or by QA members
+
+***
+
 #Fields
 * **Task ID** - first letter of sheet + task number (ex. I am in ANA sheet, the task is the 3rd task, so Task ID = A3)	
 * **Task**	- the task to be done
