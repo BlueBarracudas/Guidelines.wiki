@@ -9,7 +9,7 @@ These terms we will be using in our documents and in our communication with each
 * **JobIT**           – the name of the Resume Portal
 * **Job Listing**     – the posts made by the companies in JobIT
 * **System**          – the term used to refer to the JobIT when talking about technical discussions
-* **User**            - anyone with valid accounts that are using JobIT
+* **User**            - anyone with a valid account that is using JobIT
 
 
 
