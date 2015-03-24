@@ -1,0 +1,1 @@
+Integration every three days. Wednesday and Saturday every week.Time: TBA
