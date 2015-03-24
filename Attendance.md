@@ -9,4 +9,4 @@ Types of meetings:
 * Important meeting - All HEADS of each role must be present.
 
 #Client interviews
-* All HEADS must be present during the interview. No exceptions, no considerations regarding academic conflicts.
+* All HEADS must be present during the interview.
