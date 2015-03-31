@@ -4,7 +4,8 @@ The main content of the each page must be centered to the page, unless otherwise
 
 The UI design must follow a white and orange color scheme that is in line with Expert’s Academy’s color scheme.
 
-Width The maximum size of width should not exceed 60% of the window and minimum size should be 50%. Whenever possible all designs must have the same size for consistency. 
+Whenever possible all designs must have the same size for consistency.
+the container size of company set-up, Registration, set-up applicant profile, and company registration should have width of 60% to maintain consistency and reduce as much white space as possible. 
 
 Submit buttons should be green and cancel buttons gray. Font should be black if on a white background and should be white if on an orange background. 
 
