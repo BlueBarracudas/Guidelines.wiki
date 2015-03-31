@@ -4,3 +4,4 @@ Bootstrap has all the components needed (labels, p, button, table, forms, etc...
 
 
 Use labels (<label></label>) whenever labeling a text beside a text area. 
+
