@@ -7,3 +7,5 @@ The UI design must follow a white and orange color scheme that is in line with E
 Width The maximum size of width should not exceed 60% of the window and minimum size should be 50%. Whenever possible all designs must have the same size for consistency. 
 
 Submit buttons should be green and cancel buttons gray. Font should be black if on a white background and should be white if on an orange background. 
+
+Asterisks should be on the right side of the label, and use red font for the asterisk. 
