@@ -1,0 +1,1 @@
+In naming the UI elements such as classes and div’s , it should contain no more than 1–2 words, starting with non-capitalized letters in the first word and the second word having its first letter capitalized, with no spaces between them (example: #mainPage, #loginPage, .box)
